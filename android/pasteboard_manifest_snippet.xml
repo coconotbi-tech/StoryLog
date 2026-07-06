@@ -1,0 +1,11 @@
+<!-- pasteboard 플러그인 Android 설정: flutter create 후 AndroidManifest.xml의 <application> 태그 안에 아래 provider 블록을 추가하세요. -->
+
+<provider
+    android:name="androidx.core.content.FileProvider"
+    android:authorities="${applicationId}.provider"
+    android:exported="false"
+    android:grantUriPermissions="true">
+    <meta-data
+        android:name="android.support.FILE_PROVIDER_PATHS"
+        android:resource="@xml/provider_paths" />
+</provider>
